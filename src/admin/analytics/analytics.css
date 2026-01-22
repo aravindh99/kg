@@ -1,0 +1,116 @@
+.analytics {
+  padding: var(--spacing-xl);
+  animation: fadeIn 0.3s ease;
+}
+
+.analytics-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+}
+
+.analytics-header {
+  margin-bottom: var(--spacing-2xl);
+}
+
+.analytics-title {
+  font-size: var(--font-size-3xl);
+  font-weight: 700;
+  margin-bottom: var(--spacing-sm);
+  color: var(--color-text);
+}
+
+.analytics-subtitle {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-lg);
+}
+
+.analytics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--spacing-lg);
+  margin-bottom: var(--spacing-2xl);
+}
+
+.analytics-card {
+  transition: transform var(--transition-base);
+}
+
+.analytics-card:hover {
+  transform: translateY(-4px);
+}
+
+.analytics-card-header {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-lg);
+}
+
+.analytics-card-icon {
+  font-size: var(--font-size-2xl);
+  color: var(--color-primary);
+}
+
+.analytics-card-header h3 {
+  font-size: var(--font-size-lg);
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.analytics-card-value {
+  font-size: var(--font-size-4xl);
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: var(--spacing-xs);
+}
+
+.analytics-card-subvalue {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+}
+
+.analytics-health-card {
+  max-width: 800px;
+}
+
+.analytics-health {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.analytics-health-item {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.analytics-health-label {
+  min-width: 150px;
+  color: var(--color-text-secondary);
+  font-weight: 500;
+}
+
+.analytics-health-bar {
+  flex: 1;
+  height: 8px;
+  background: var(--color-surface-light);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.analytics-health-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--color-success), var(--color-primary));
+  border-radius: var(--radius-full);
+  transition: width var(--transition-base);
+}
+
+.analytics-health-value {
+  min-width: 50px;
+  text-align: right;
+  font-weight: 600;
+  color: var(--color-text);
+}
